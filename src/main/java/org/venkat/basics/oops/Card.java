@@ -7,7 +7,8 @@ import lombok.Setter;
 @Setter
 @Getter
 @AllArgsConstructor
-public class Card {
+abstract public class Card implements IPayment{
     private String cardNum;
     private String userName;
+
 }
